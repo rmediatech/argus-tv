@@ -3,6 +3,7 @@ package com.rmediatech.sovereignremote
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.LaunchedEffect
 import androidx.lifecycle.lifecycleScope
 import com.rmediatech.sovereignremote.discovery.UniversalTvScanner
@@ -48,6 +49,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
         window.addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         com.rmediatech.sovereignremote.logging.SovereignLogger.init(applicationContext)
         com.rmediatech.sovereignremote.logging.SovereignLogger.i(
