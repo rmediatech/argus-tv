@@ -2,7 +2,7 @@
 
 **Last Updated:** October 13, 2026  
 **Developer:** Rmediatech LLC ([rmediatech.com](https://rmediatech.com))  
-**Contact:** `rick@rmediatech.com`  
+**Contact:** `support@rmediatech.com`  
 
 ---
 
@@ -41,5 +41,5 @@ If you have any questions or feedback regarding this Privacy Policy or our softw
 **Rmediatech LLC**  
 5325 N Camac St  
 Philadelphia, PA 19141  
-Email: `rick@rmediatech.com`  
+Email: `support@rmediatech.com`  
 Web: `https://rmediatech.com`

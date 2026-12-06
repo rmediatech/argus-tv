@@ -57,7 +57,7 @@ Crafted with care by Rmediatech LLC (rmediatech.com).
 
 * **App Category:** Tools (or Video Players & Editors)
 * **Tags:** Remote control, Smart TV, Wi-Fi, Android TV, Roku
-* **Developer Email:** `rick@rmediatech.com`
+* **Developer Email:** `support@rmediatech.com`
 * **Developer Website:** `https://rmediatech.com`
 * **Developer Phone:** `+12156674172`
 * **Privacy Policy URL:** `https://rmediatech.com/privacy` (Text provided in `PRIVACY_POLICY.md`)
