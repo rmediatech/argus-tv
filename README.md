@@ -2,6 +2,7 @@
 
 <div align="center">
 
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Argus%20TV-10B981?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.rmediatech.sovereignremote)
 [![Download Signed APK](https://img.shields.io/badge/Download-Signed%20APK%20(v1.3.5)-10B981?style=for-the-badge&logo=android&logoColor=black)](https://github.com/rmediatech/argus-tv/releases/download/v1.3.5/argus-v1.3.5.apk)
 [![Version](https://img.shields.io/badge/Version-v1.3.5-blue?style=for-the-badge)](CHANGELOG.md)
 [![RMediaTech Official](https://img.shields.io/badge/RMediaTech-Official%20Fleet-FFB300?style=for-the-badge&logo=shield&logoColor=black)](https://rmediatech.com)
