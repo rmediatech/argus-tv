@@ -31,20 +31,20 @@ VERSION ?= 1.1.0
 
 deploy-phone:
 	@echo "📲 Deploying release APK to phone via xua bridge (SOP-ANDROID-DEBUG-01)..."
-	@scp dist/release-v$(VERSION)/argus-v$(VERSION).apk xua:/home/rick/downloads/argus-v$(VERSION).apk
-	@TARGET_DEV=$$(ssh xua "/home/rick/adb-sdk devices | grep -E '^192\.168\.1\.168:[0-9]+[[:space:]]+device' | awk '{print \$$1}' | head -n 1"); \
+	@scp dist/release-v$(VERSION)/argus-v$(VERSION).apk xua:$HOME/downloads/argus-v$(VERSION).apk
+	@TARGET_DEV=$$(ssh xua "$HOME/adb-sdk devices | grep -E '^192\.168\.1\.168:[0-9]+[[:space:]]+device' | awk '{print \$$1}' | head -n 1"); \
 	if [ -z "$$TARGET_DEV" ]; then \
-		CONNECT_PORT=$$(ssh xua "/home/rick/adb-sdk mdns services | grep -E 'R5GL1218H5J.*_adb-tls-connect' | grep -oE '192\.168\.1\.168:[0-9]+' | cut -d: -f2 | head -n 1"); \
+		CONNECT_PORT=$$(ssh xua "$HOME/adb-sdk mdns services | grep -E 'R5GL1218H5J.*_adb-tls-connect' | grep -oE '192\.168\.1\.168:[0-9]+' | cut -d: -f2 | head -n 1"); \
 		if [ -n "$$CONNECT_PORT" ]; then \
 			echo "Connecting to phone on port $$CONNECT_PORT..."; \
-			ssh xua "/home/rick/adb-sdk connect 192.168.1.168:$$CONNECT_PORT"; \
-			TARGET_DEV="192.168.1.168:$$CONNECT_PORT"; \
+			ssh xua "$HOME/adb-sdk connect 192.0.2.50:$$CONNECT_PORT"; \
+			TARGET_DEV="192.0.2.50:$$CONNECT_PORT"; \
 		fi; \
 	fi; \
 	if [ -n "$$TARGET_DEV" ]; then \
 		echo "Detected active phone: $$TARGET_DEV"; \
-		ssh xua "/home/rick/adb-sdk -s $$TARGET_DEV install -r /home/rick/downloads/argus-v$(VERSION).apk"; \
-		ssh xua "/home/rick/adb-sdk -s $$TARGET_DEV shell am start -n $(PACKAGE_NAME)/.MainActivity"; \
+		ssh xua "$HOME/adb-sdk -s $$TARGET_DEV install -r $HOME/downloads/argus-v$(VERSION).apk"; \
+		ssh xua "$HOME/adb-sdk -s $$TARGET_DEV shell am start -n $(PACKAGE_NAME)/.MainActivity"; \
 		echo "🎉 Argus deployed and launched successfully on phone!"; \
 	else \
 		echo "❌ Phone not detected. Ensure Wireless Debugging is ON in Developer options."; \

@@ -149,6 +149,6 @@ Follow these steps once you access Google Play Console:
    - Go to **Production** -> **Create New Release**.
    - Upload `dist/release-v1.3.5/argus-v1.3.5.aab` (or direct unsigned/signed release build).
    - Release Name: `1.3.5 - Universal Lockstep D-Pad & Cinema Watch Party Engine`
-   - Release Notes: Copy from [CHANGELOG.md](file:///home/emhcet/private/projects/desktop/android/argus/CHANGELOG.md).
+   - Release Notes: Copy from [CHANGELOG.md](../CHANGELOG.md).
 7. **Submit for Review**:
    - Click **Review release** -> **Start rollout to Production**!
