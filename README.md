@@ -105,8 +105,8 @@ Argus features the **Sovereign Cinema Engine** — direct hardware playback obse
 │ [              BEAM STRAIGHT TO TV                   ] │
 ├────────────────────────────────────────────────────────┤
 │ MULTI-TV WATCH PARTY SYNC (LOCKSTEP FANOUT)            │
-│ • Living Room TV (192.168.1.186)              [LEADER] │
-│ • Bedroom TV (192.168.1.158)                  [SYNCED] │
+│ • Living Room TV (192.0.2.186)              [LEADER] │
+│ • Bedroom TV (192.0.2.158)                  [SYNCED] │
 │                                                        │
 │ [🛑 STOP PARTY & RETURN ALL SCREENS TO HOME LAUNCHER ] │
 └────────────────────────────────────────────────────────┘
